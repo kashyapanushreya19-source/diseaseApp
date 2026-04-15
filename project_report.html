@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disease Information Web Application Report</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        pre {
+            background: #f4f4f4;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Disease Information Web Application Using Flask</h1>
+
+<h2>1. Objective</h2>
+<p>To design and develop a simple web application using Flask that allows users to search for information about diseases.</p>
+
+<h2>2. Tools and Technologies Used</h2>
+<ul>
+    <li>Python</li>
+    <li>Flask Framework</li>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>VS Code</li>
+</ul>
+
+<h2>3. Project Description</h2>
+<p>
+This project is a web-based application where users can search for disease-related information.
+The user enters a disease name in a form, and Flask processes the input and displays
+symptoms and treatment dynamically using HTML templates.
+</p>
+
+<h2>4. Project Structure</h2>
+<pre>
+disease_app/
+│
+├── app.py
+├── templates/
+│     ├── index.html
+│     └── result.html
+└── static/
+</pre>
+
+<h2>5. Working of the Application</h2>
+<ol>
+    <li>User opens homepage</li>
+    <li>Enters disease name</li>
+    <li>Clicks search button</li>
+    <li>Data is sent to Flask backend</li>
+    <li>Flask processes input</li>
+    <li>Result is displayed on screen</li>
+</ol>
+
+<h2>6. Code Explanation</h2>
+
+<h3>Backend (Flask)</h3>
+<ul>
+    <li>Handles routing using Flask</li>
+    <li>Receives user input using POST method</li>
+    <li>Processes data using Python dictionary</li>
+    <li>Sends result to HTML template</li>
+</ul>
+
+<h3>Frontend (HTML)</h3>
+<ul>
+    <li>index.html contains form</li>
+    <li>result.html displays output</li>
+</ul>
+
+<h2>7. Sample Output</h2>
+<p><b>Input:</b> Diabetes</p>
+<p><b>Output:</b></p>
+<ul>
+    <li>Symptoms: High blood sugar</li>
+    <li>Treatment: Insulin therapy</li>
+</ul>
+
+<h2>8. Conclusion</h2>
+<p>
+This project demonstrates basic full stack development using Flask. It shows how frontend and backend
+work together to process user input and display dynamic results.
+</p>
+
+<h2>9. Future Enhancements</h2>
+<ul>
+    <li>Add more diseases</li>
+    <li>Connect database</li>
+    <li>Add better UI using CSS</li>
+    <li>Deploy application online</li>
+</ul>
+
+</body>
+</html>
